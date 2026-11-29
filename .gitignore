@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Build output
+dist/
+*.app
+
+# Xcode
+DerivedData/
+*.xcodeproj
+xcuserdata/
+
+# Editors
+.vscode/
+.idea/
+*.swp
